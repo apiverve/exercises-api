@@ -24,7 +24,7 @@ class ValidationError(ExercisesAPIClientError):
 class ExercisesAPIClient:
     # Validation rules for parameters (generated from schema)
     VALIDATION_RULES = {
-        "muscle": {"type": "string", "required": True},
+        "muscle": {"type": "string", "required": False},
         "name": {"type": "string", "required": False, "maxLength": 100},
         "equipment": {"type": "string", "required": False}
     }
