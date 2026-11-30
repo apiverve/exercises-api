@@ -30,15 +30,20 @@ paths:
           in: query
           schema:
             type: string
-          required: true
-          description: The muscle group to get exercises for
+          required: false
+          description: >-
+            The muscle group to get exercises for. Optional when name or
+            equipment is given; everyday names abs, core, back, legs, arms,
+            quads, hams, delts and pecs cover their muscle groups
           example: chest
         - name: name
           in: query
           schema:
             type: string
           required: false
-          description: The name of the exercise to get information about
+          description: >-
+            The name of the exercise to get information about; hyphens, spaces
+            and plurals don't matter (pull up, pull-up and pullups all match)
           example: barbell
         - name: equipment
           in: query
