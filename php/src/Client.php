@@ -34,7 +34,7 @@ class Client
      * Validation rules for parameters
      */
     private const VALIDATION_RULES = [
-        'muscle' => ['type' => 'string', 'required' => true],
+        'muscle' => ['type' => 'string', 'required' => false],
         'name' => ['type' => 'string', 'required' => false, 'maxLength' => 100],
         'equipment' => ['type' => 'string', 'required' => false]
     ];
