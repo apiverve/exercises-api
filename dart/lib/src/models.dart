@@ -104,18 +104,18 @@ class ExercisesDataExercisesItem {
 }
 
 class ExercisesRequest {
-  String muscle;
+  String? muscle;
   String? name;
   String? equipment;
 
   ExercisesRequest({
-    required this.muscle,
+    this.muscle,
     this.name,
     this.equipment,
   });
 
   Map<String, dynamic> toJson() => {
-      'muscle': muscle,
+      if (muscle != null) 'muscle': muscle,
       if (name != null) 'name': name,
       if (equipment != null) 'equipment': equipment,
     };
