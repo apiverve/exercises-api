@@ -57,17 +57,20 @@ class PremiumInfo {
 
 class ExercisesData {
   num? count;
+  num? totalMatches;
   List<String>? filteredOn;
   List<ExercisesDataExercisesItem>? exercises;
 
   ExercisesData({
     this.count,
+    this.totalMatches,
     this.filteredOn,
     this.exercises,
   });
 
   factory ExercisesData.fromJson(Map<String, dynamic> json) => ExercisesData(
       count: json['count'],
+      totalMatches: json['totalMatches'],
       filteredOn: (json['filteredOn'] as List?)?.cast<String>(),
       exercises: (json['exercises'] as List?)?.map((e) => ExercisesDataExercisesItem.fromJson(e)).toList(),
     );
