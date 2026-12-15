@@ -25,9 +25,10 @@ declare module '@apiverve/exercises' {
 
 
   interface ExercisesData {
-      count:      number | null;
-      filteredOn: (null | string)[];
-      exercises:  Exercise[];
+      count:        number | null;
+      totalMatches: number | null;
+      filteredOn:   (null | string)[];
+      exercises:    Exercise[];
   }
   
   interface Exercise {
